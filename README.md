@@ -1,16 +1,20 @@
-## Hi there 👋
+### Oleksandr Parkhomei
 
-<!--
-**SashaParhomey/SashaParhomey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+4th-year Computer Science student in Radom, Poland. I build Telegram bots, Mini Apps
+and small automation tools, mostly in Node.js/TypeScript and Python.
 
-Here are some ideas to get you started:
+**Things I've built**
+- **Telegram bot + Mini App** – referral and task system for a Telegram channel.
+  grammY + Fastify bot, REST API on Prisma/PostgreSQL/Redis, React Mini App,
+  Docker + Caddy deploy, CI on GitHub Actions. Telegram initData is checked with HMAC
+  on every request, balance operations are idempotent.
+- **IB trading bot** – Python bot for the NY Initial Balance breakout on EURUSD,
+  XAUUSD and GER40. Sends signals to Telegram or places orders in MetaTrader 5
+  with risk-based position sizing; trades and stats stored in SQLite.
+- **Car rental website** – PHP reservation site: login, availability, booking, cancellation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Node.js · TypeScript · Python · Fastify · Prisma · PostgreSQL · Redis ·
+React · Docker · Git · Telegram Bot API · MetaTrader 5
+
+Open to an internship or junior developer role (remote or hybrid) and freelance bot projects.
+Upwork: https://www.upwork.com/freelancers/~012a50144b261279a1
