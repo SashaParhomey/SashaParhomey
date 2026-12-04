@@ -4,14 +4,14 @@
 and small automation tools, mostly in Node.js/TypeScript and Python.
 
 **Things I've built**
-- **Telegram bot + Mini App** – referral and task system for a Telegram channel.
+- **[inter-bot](https://github.com/SashaParhomey/inter-bot)** – Telegram bot + Mini App with referrals, tasks and rewards.
   grammY + Fastify bot, REST API on Prisma/PostgreSQL/Redis, React Mini App,
   Docker + Caddy deploy, CI on GitHub Actions. Telegram initData is checked with HMAC
   on every request, balance operations are idempotent.
-- **IB trading bot** – Python bot for the NY Initial Balance breakout on EURUSD,
+- **[ib-trading-bot](https://github.com/SashaParhomey/ib-trading-bot)** – Python bot for the NY Initial Balance breakout on EURUSD,
   XAUUSD and GER40. Sends signals to Telegram or places orders in MetaTrader 5
   with risk-based position sizing; trades and stats stored in SQLite.
-- **Car rental website** – PHP reservation site: login, availability, booking, cancellation.
+- **[Strona](https://github.com/SashaParhomey/Strona)** – PHP car rental reservation site: login, availability, booking, cancellation.
 
 **Stack:** Node.js · TypeScript · Python · Fastify · Prisma · PostgreSQL · Redis ·
 React · Docker · Git · Telegram Bot API · MetaTrader 5
