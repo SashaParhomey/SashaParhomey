@@ -4,7 +4,7 @@
 and small automation tools, mostly in Node.js/TypeScript and Python.
 
 **Things I've built**
-- **[inter-bot](https://github.com/SashaParhomey/inter-bot)** – Telegram bot + Mini App with referrals, tasks and rewards.
+- **[telegram-rewards-bot](https://github.com/SashaParhomey/telegram-rewards-bot)** – Telegram bot + Mini App with referrals, tasks and rewards.
   grammY + Fastify bot, REST API on Prisma/PostgreSQL/Redis, React Mini App,
   Docker + Caddy deploy, CI on GitHub Actions. Telegram initData is checked with HMAC
   on every request, balance operations are idempotent.
